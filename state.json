@@ -357,6 +357,11 @@
       "date": "2026-11-29",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "보안 민감 문서, 사내 로컬 LLM으로 안전하게 요약하는 기준"
+    },
+    "20261130-reel": {
+      "date": "2026-12-01",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "AI가 내 캘린더·메일·드라이브를 직접 읽으면 달라지는 점"
     }
   }
 }
