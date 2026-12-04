@@ -2,10 +2,14 @@ name: 인스타 엑셀 30일 자동 게시
 
 # KST 20:00 target + same-evening retries. Next-day 07:15 recovery.
 # GitHub cron may run late; exact punctual publication is not guaranteed.
+# 2026-12-04: 워크플로 재활성화 후 cron이 재등록되지 않아, 동일 시각(20:00/20:20/20:40·익일 07:15 KST)을
+# timezone 명시 cron으로 다시 커밋한다(GitHub 문서: scheduled workflow 재등록 절차).
 on:
   schedule:
-    - cron: "0,20,40 11 * * *"
-    - cron: "15 22 * * *"
+    - timezone: "Asia/Seoul"
+      cron: "0,20,40 20 * * *"
+    - timezone: "Asia/Seoul"
+      cron: "15 7 * * *"
   workflow_dispatch:
     inputs:
       day:
