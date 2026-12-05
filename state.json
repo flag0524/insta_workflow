@@ -362,6 +362,11 @@
       "date": "2026-12-01",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "AI가 내 캘린더·메일·드라이브를 직접 읽으면 달라지는 점"
+    },
+    "20261204-reel": {
+      "date": "2026-12-05",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "공공기관 필수 한글(HWPX) 양식, 파이썬으로 자동 채우기"
     }
   }
 }
