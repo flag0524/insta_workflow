@@ -367,6 +367,11 @@
       "date": "2026-12-05",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "공공기관 필수 한글(HWPX) 양식, 파이썬으로 자동 채우기"
+    },
+    "20261206-reel": {
+      "date": "2026-12-07",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "아침마다 분야별 핵심 뉴스 6건만 골라주는 자동 브리핑"
     }
   }
 }
