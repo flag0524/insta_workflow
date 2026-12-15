@@ -387,6 +387,11 @@
       "date": "2026-12-13",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "공고·입찰·일정 변경, 매일 직접 들어가 보지 않는 자동 확인법"
+    },
+    "20261214-reel": {
+      "date": "2026-12-15",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "조사하는 AI와 실행하는 AI를 나누면 오류가 줄어드는 이유"
     }
   }
 }
