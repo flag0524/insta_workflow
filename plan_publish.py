@@ -142,7 +142,16 @@ def verify_target(legacy):
     response = requests.get(f"{legacy.GRAPH}/{os.environ['IG_USER_ID']}",
                             params={'fields': 'username', 'access_token': os.environ['IG_ACCESS_TOKEN']}, timeout=20)
     if response.status_code != 200:
-        raise RuntimeError(f'Account verification failed HTTP {response.status_code}')
+        # Meta 오류 본문(code/subcode/message)은 토큰을 포함하지 않으므로
+        # 만료·권한·계정 ID 문제를 구분할 수 있도록 로그에 남긴다.
+        detail = ''
+        try:
+            error = response.json().get('error', {})
+            detail = (f" code={error.get('code')} subcode={error.get('error_subcode')}"
+                      f" type={error.get('type')} message={error.get('message')}")
+        except ValueError:
+            detail = f" body={response.text[:200]}"
+        raise RuntimeError(f'Account verification failed HTTP {response.status_code}{detail}')
     if response.json().get('username') != 'flag_21':
         raise RuntimeError('Target account mismatch; publication blocked')
 
