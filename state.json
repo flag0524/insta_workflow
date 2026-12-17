@@ -392,6 +392,11 @@
       "date": "2026-12-15",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "조사하는 AI와 실행하는 AI를 나누면 오류가 줄어드는 이유"
+    },
+    "20261216-reel": {
+      "date": "2026-12-17",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "자동화 봇 API 토큰 만료와 유출 사고, 미리 막는 관리법"
     }
   }
 }
