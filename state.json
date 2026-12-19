@@ -404,6 +404,11 @@
       "date": "2026-12-17",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "자동화 봇 API 토큰 만료와 유출 사고, 미리 막는 관리법"
+    },
+    "20261218-reel": {
+      "date": "2026-12-19",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "대본부터 SEO·썸네일까지 한 번에 뽑는 콘텐츠 제작 루틴"
     }
   }
 }
