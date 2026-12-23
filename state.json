@@ -428,6 +428,11 @@
       "date": "2026-12-21",
       "reason": "Reviewed manifest missing or unreadable",
       "topic": "모르는 부재중 전화·수상한 보안 메일, AI 비서로 바로 걸러내기"
+    },
+    "20261222-reel": {
+      "date": "2026-12-23",
+      "reason": "Reviewed manifest missing or unreadable",
+      "topic": "사내 챗봇 답변이 자꾸 빗나갈 때 뜯어봐야 할 로그 3가지"
     }
   }
 }
